@@ -1,0 +1,146 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FAF9F9"
+    android:paddingTop="8dp"
+    android:paddingBottom="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingBottom="16dp">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/baseline_arrow_drop_down_24"
+                android:contentDescription="Logo" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginLeft="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MindDrain"
+                    android:textColor="#161515"
+                    android:textStyle="bold"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Free version"
+                    android:textColor="#FFD700"
+                    android:textSize="14sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#F6EFEF" />
+
+        <!-- Menu Items -->
+        <LinearLayout
+            android:id="@+id/btnRate"
+            style="@style/MenuItemStyle">
+            <ImageView
+                style="@style/MenuIconStyle"
+                android:src="@drawable/ic_star" />
+            <TextView
+                style="@style/MenuTextStyle"
+                android:text="Rate the App" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnShare"
+            style="@style/MenuItemStyle">
+            <ImageView
+                style="@style/MenuIconStyle"
+                android:src="@drawable/ic_share" />
+            <TextView
+                style="@style/MenuTextStyle"
+                android:text="Share" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnHelp"
+            style="@style/MenuItemStyle">
+            <ImageView
+                style="@style/MenuIconStyle"
+                android:src="@drawable/ic_help" />
+            <TextView
+                style="@style/MenuTextStyle"
+                android:text="Help" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnFeedback"
+            style="@style/MenuItemStyle">
+            <ImageView
+                style="@style/MenuIconStyle"
+                android:src="@drawable/ic_feedback" />
+            <TextView
+                style="@style/MenuTextStyle"
+                android:text="Send feedback" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnAbout"
+            style="@style/MenuItemStyle">
+            <ImageView
+                style="@style/MenuIconStyle"
+                android:src="@drawable/ic_info" />
+            <TextView
+                style="@style/MenuTextStyle"
+                android:text="About" />
+        </LinearLayout>
+
+        <!-- Dark Mode Switch -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#FDFBFB"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp">
+
+            <ImageView
+                style="@style/MenuIconStyle"
+                android:src="@drawable/ic_darkmode" />
+
+            <TextView
+                style="@style/MenuTextStyle"
+                android:text="Dark Mode"
+                android:layout_weight="1" />
+
+            <Switch
+                android:id="@+id/switchDarkMode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:minWidth="48dp"
+                android:minHeight="48dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

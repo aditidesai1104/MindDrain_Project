@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="16dp">
+
+    <!-- Step 1: Restriction Editing -->
+    <LinearLayout
+        android:id="@+id/restrictionEditingLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1 Restriction Editing"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <RadioButton
+            android:id="@+id/rbRestrictAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Restrict All (No editing allowed)"
+            android:textColor="#EEEEEE"
+            android:padding="8dp"
+            android:layout_marginTop="8dp" />
+
+        <RadioButton
+            android:id="@+id/rbRestrictSpecific"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Restrict Specific"
+            android:textColor="#EEEEEE"
+            android:padding="8dp"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+
+    <!-- Step 4: Activate Device Admin -->
+    <LinearLayout
+        android:id="@+id/activateDeviceAdminLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:orientation="vertical"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4 Activate Device Admin"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Grant permission to enforce restrictions"
+            android:textColor="#BBBBBB"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnDeviceAdmin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Activate Device Admin"
+            android:onClick="onRequestDeviceAdmin" />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="12dp"
+        android:background="#448AFF"
+        android:text="Next"
+        android:textColor="#212121" />
+
+    <Button
+        android:id="@+id/btnActivate"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Activate"
+        android:textColor="#AAA"
+        android:background="#B0BEC5"
+        android:enabled="false" />
+
+</LinearLayout>

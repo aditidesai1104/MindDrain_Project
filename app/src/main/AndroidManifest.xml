@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+
+    <!-- Query all apps with launcher icons -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/brain"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MindDrain"
+        tools:ignore="ExtraText">
+
+        <service
+            android:name=".TimeLimitOverlayService"
+            android:foregroundServiceType="mediaProjection|connectedDevice"
+            android:exported="false"
+            tools:ignore="ForegroundServicePermission,MissingClass" />
+
+        <service
+            android:name=".ForegroundAppService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:enabled="true"
+            tools:ignore="ForegroundServicePermission,MissingClass">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+
+        <!-- Broadcast Receivers -->
+        <receiver
+            android:name=".BootReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Launcher Activity -->
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.App.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+
+        <!-- Other Activities -->
+        <activity android:name=".PermissionActivity" android:exported="true" />
+        <activity android:name=".MainActivity" android:exported="true" />
+        <activity android:name=".ScreenTime" android:exported="true" />
+        <activity android:name=".AppLaunches" android:exported="true" />
+        <activity android:name=".Login" android:exported="true" />
+        <activity android:name=".SignupActivity" android:exported="true" />
+        <activity android:name=".ResetPassword" android:exported="true" />
+        <activity android:name=".BrowsingTimeActivity" android:exported="true" />
+        <activity android:name=".ModesActivity" android:exported="true" />
+        <activity android:name=".ConditionSelectionActivity" />
+        <activity android:name=".UsageLimitActivity" />
+        <activity android:name=".TimeIntervalActivity" />
+        <activity android:name=".HelpActivity" />
+        <activity android:name=".FeedbackActivity" />
+        <activity android:name=".AboutActivity" />
+        <activity android:name=".PrivacyPolicyActivity" />
+        <activity android:name=".LockModeActivity"/>
+        <activity android:name=".StrictModeActivity"/>
+        <activity android:name=".StatsActivity" />
+        <activity android:name=".LockScreenActivity"/>
+        <receiver android:name=".IntervalAlarmReceiver"/>
+
+
+
+        <!-- Block screen activity with full-screen, lock screen theme -->
+        <activity
+            android:name=".BlockScreenActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.MindDrain.FullScreen"
+            android:launchMode="singleTask"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true" />
+
+        <receiver
+            android:name=".MyDeviceAdminReceiver"
+            android:exported="true"
+            android:permission="android.permission.BIND_DEVICE_ADMIN"
+            android:label="@string/app_name"
+            tools:ignore="MissingClass">
+            <meta-data
+                android:name="android.app.device_admin"
+                android:resource="@xml/device_admin" />
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".AppBlockerService"
+            android:enabled="true"
+            android:exported="false" />
+
+        <service android:name=".AppUsageMonitorService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false" />
+
+
+
+    </application>
+
+</manifest>

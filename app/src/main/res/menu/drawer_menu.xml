@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:title="Stay Focused Free Version"/>
+    <item android:id="@+id/nav_pro" android:title="Get Pro Version"/>
+    <item android:id="@+id/nav_block_screen" android:title="Block Screen"/>
+    <item android:id="@+id/nav_settings" android:title="Settings"/>
+    <item android:id="@+id/nav_backup" android:title="Backup &amp; Restore"/>
+    <item android:id="@+id/nav_help" android:title="Help"/>
+</menu>

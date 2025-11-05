@@ -1,0 +1,5 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="#FFF8E1" /> <!-- Light yellow fill -->
+    <stroke android:width="2dp" android:color="#FFC107"/> <!-- Orange border -->
+</shape>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/activityUsageLimit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Set usage limit"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="20dp"
+            android:textColor="@color/black" />
+
+        <!-- Daily Limit Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daily Limit"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingBottom="6dp"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@+id/tvDailyLimit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:drawable/edit_text"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="12dp"
+            android:text="Select Daily Limit (HH:MM)"
+            android:textColor="@color/black"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnSetDaily"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Set Daily Limit"
+            android:layout_marginTop="8dp"
+            android:textColor="@android:color/white" />
+
+        <!-- Hourly Limit Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hourly Limit"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingTop="20dp"
+            android:paddingBottom="6dp"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@+id/tvHourlyLimit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:drawable/edit_text"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="12dp"
+            android:text="Select Hourly Limit (HH:MM)"
+            android:textColor="@color/black"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnSetHourly"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Set Hourly Limit"
+            android:layout_marginTop="8dp"
+            android:textColor="@android:color/white" />
+
+        <!-- Save Limits Button -->
+        <Button
+            android:id="@+id/btnSaveLimits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Limits"
+            android:layout_marginTop="24dp"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+</ScrollView>

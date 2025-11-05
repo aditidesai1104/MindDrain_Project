@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values-night/colors.xml -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="background" tools:ignore="MissingDefaultResource">#FDFDFD</color> <!-- black background -->
+    <color name="textPrimary" tools:ignore="MissingDefaultResource">#101010</color> <!-- white text -->
+    <color name="cardBackground1" tools:ignore="MissingDefaultResource">#FDFDFD</color>
+    <color name="cardBackground2" tools:ignore="MissingDefaultResource">#FDFDFD</color>
+    <color name="cardBackground3" tools:ignore="MissingDefaultResource">#FDFDFD</color>
+    <color name="cardBackground4" tools:ignore="MissingDefaultResource">#FDFDFD</color>
+    <!-- other colors -->
+
+
+    <color name="primary" tools:ignore="MissingDefaultResource">#BB86FC</color>
+    <color name="onPrimary" tools:ignore="MissingDefaultResource">#000000</color>
+    <color name="onBackground" tools:ignore="MissingDefaultResource">#FFFFFF</color>
+</resources>
+

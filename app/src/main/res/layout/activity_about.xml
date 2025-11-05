@@ -1,0 +1,78 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F5F5FA"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:gravity="center_vertical"
+        android:paddingBottom="16dp">
+        <ImageView
+            android:src="@drawable/brain"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginRight="18dp" />
+        <TextView
+            android:text="MindDrain"
+            android:textSize="28sp"
+            android:textColor="#0E0E0F"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <TextView
+        android:text="minddrain – App Block is a self-control app that helps you focus by restricting your access to distracting apps, websites, and other digital content during your chosen time intervals. With customizable blocking settings and daily usage limits, you can create a digital environment that supports your productivity. Spending too much time on social networking or messaging apps? Block them and regain control of your day."
+        android:textSize="15sp"
+        android:textColor="#101010"
+        android:layout_marginBottom="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:text="Version 10.4.0"
+        android:textColor="#090909"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/about_contact_us_btn"
+        android:text="Contact Us"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3535A5"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/about_privacy_btn"
+        android:text="Privacy Policy"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3535A5"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/about_rate_btn"
+        android:text="Rate the App"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3535A5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:text="Copyrights © 2025"
+        android:textColor="#090909"
+        android:textSize="12sp"
+        android:layout_marginTop="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"/>
+</LinearLayout>

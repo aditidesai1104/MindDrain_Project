@@ -1,0 +1,48 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F8F8F8"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <TextView
+        android:text="Send feedback"
+        android:textSize="28sp"
+        android:textColor="#161515"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/feedback_email"
+        android:hint="Email Address"
+        android:textColorHint="#666"
+        android:textColor="#090909"
+        android:background="#F9F9FD"
+        android:layout_marginBottom="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="48dp" />
+
+    <EditText
+        android:id="@+id/feedback_text"
+        android:hint="Feedback / Help / Feature Request"
+        android:textColorHint="#666"
+        android:textColor="#141414"
+        android:background="#F9F9FD"
+        android:layout_marginBottom="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:gravity="top|start"
+        android:inputType="textMultiLine"
+        android:minLines="4" />
+
+    <Button
+        android:id="@+id/feedback_submit"
+        android:text="SUBMIT"
+        android:textColor="#F7F7FA"
+        android:backgroundTint="#673AB7"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="48dp" />
+</LinearLayout>

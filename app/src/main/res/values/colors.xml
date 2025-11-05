@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_gray">#2C2C2C</color>
+    <color name="light_gray">#A9A9A9</color>
+    <color name="primary_blue">#3F51B5</color>
+    <!-- res/values/colors.xml -->
+        <color name="background">#FFFFFF</color> <!-- white background -->
+        <color name="textPrimary">#000000</color> <!-- black text -->
+        <color name="cardBackground1">#F5F5F5</color>
+        <color name="cardBackground2">#E0E0E0</color>
+        <color name="cardBackground3">#BDBDBD</color>
+        <color name="cardBackground4">#9E9E9E</color>
+        <!-- other colors -->
+
+    <!-- These colors for your theme primary colors if needed -->
+        <color name="primary">#6200EE</color>
+        <color name="onPrimary">#FFFFFF</color>
+        <color name="onBackground">#F4F2F2</color>
+    <color name="selected_item_bg">#D0E8FF</color>
+
+
+
+</resources>

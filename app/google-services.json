@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "350902157712",
+    "firebase_url": "https://minddrain-a3467-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "minddrain-a3467",
+    "storage_bucket": "minddrain-a3467.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350902157712:android:045d7368013c569a2a7315",
+        "android_client_info": {
+          "package_name": "com.example.brainrot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDShJaccxqHmIvQO-RZrmyZyUn-OUT5Ayo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350902157712:android:5883341612bd27692a7315",
+        "android_client_info": {
+          "package_name": "com.example.minddrain"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDShJaccxqHmIvQO-RZrmyZyUn-OUT5Ayo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
